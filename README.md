@@ -51,5 +51,5 @@ Mahasiswa S1 Teknik Informatika di Institut Teknologi PLN yang memiliki ketertar
 
 ## 💬 Hubungi Saya
 
-- **LinkedIn:** https://www.linkedin.com/in/abdul-muthalif-muis/
+- **LinkedIn:** linkedin.com/in/abdulmuthalifmuis
 - **Email:** abdulmuthalifmuis03@gmail.com
